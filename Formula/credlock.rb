@@ -22,9 +22,10 @@ class Credlock < Formula
     return unless OS.mac?
 
     # Sign with the hardened runtime. Without it macOS loads whatever
-    # DYLD_INSERT_LIBRARIES names into credlock, so any program running as you
-    # could start the helper with its own code inside, and see every secret
-    # approved after. Library validation stays off, because the 1Password SDK
+    # DYLD_INSERT_LIBRARIES names into credlock, and lets a debugger attach.
+    # It keeps code out of this build's processes, not a program running as you
+    # away from secrets: that can stand in for credlock instead (credlock's
+    # README, Limits). Library validation stays off, because the 1Password SDK
     # loads 1Password's own library, which AgileBits signs. Homebrew re-signs a
     # binary only when it relocates it, and keeps these flags and entitlements.
     entitlements = buildpath/"cmd/credlock/credlock.entitlements"
