@@ -1,8 +1,8 @@
 class Credlock < Formula
   desc "Hand secrets to one command at a time, after you see what is asked and why"
   homepage "https://github.com/cdmckay/credlock"
-  url "https://github.com/cdmckay/credlock/archive/refs/tags/v0.5.1.tar.gz"
-  sha256 "34a0a598e4472755d4993498e8042a963389c9ccda1c5f0de48304bbd558254f"
+  url "https://github.com/cdmckay/credlock/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "7848aab3618805bde9abc62a059f07ed8406f0be3085a66fa863f2d9263ba5df"
   license "GPL-3.0-or-later"
   head "https://github.com/cdmckay/credlock.git", branch: "main"
 
